@@ -4,7 +4,7 @@ import java.awt.event.*;
 
 public class CalculatorApp {
     public static void main(String[] args) {
-        JFrame frame = new JFrame("Simple Calculator");
+        JFrame frame = new JFrame("calculator");
         frame.setSize(300, 250);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setLayout(new GridLayout(5, 1));
@@ -16,19 +16,19 @@ public class CalculatorApp {
         JPanel buttonPanel = new JPanel();
         buttonPanel.setLayout(new GridLayout(1, 4, 5, 5));
 
-        JButton add = new JButton("+");
-        JButton sub = new JButton("-");
-        JButton mul = new JButton("*");
-        JButton div = new JButton("/");
+        JButton add = new JButton("Add");
+        JButton sub = new JButton("Sub");
+        JButton mul = new JButton("Mul");
+        JButton div = new JButton("divid");
 
         buttonPanel.add(add);
         buttonPanel.add(sub);
         buttonPanel.add(mul);
         buttonPanel.add(div);
 
-        frame.add(new JLabel("Enter First Number:", JLabel.CENTER));
+        frame.add(new JLabel("Enter Number:", JLabel.CENTER));
         frame.add(num1Field);
-        frame.add(new JLabel("Enter Second Number:", JLabel.CENTER));
+        frame.add(new JLabel("Enter Number:", JLabel.CENTER));
         frame.add(num2Field);
         frame.add(buttonPanel);
         frame.add(resultLabel);
