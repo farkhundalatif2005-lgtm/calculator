@@ -8,7 +8,7 @@ public class CalculatorApp {
         frame.setSize(300, 250);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setLayout(new GridLayout(5, 1));
-
+        
         JTextField num1Field = new JTextField();
         JTextField num2Field = new JTextField();
         JLabel resultLabel = new JLabel("Result: ", JLabel.CENTER);
@@ -26,9 +26,9 @@ public class CalculatorApp {
         buttonPanel.add(mul);
         buttonPanel.add(div);
 
-        frame.add(new JLabel("Enter Number:", JLabel.CENTER));
+        frame.add(new JLabel("Enter First  Number:", JLabel.CENTER));
         frame.add(num1Field);
-        frame.add(new JLabel("Enter Number:", JLabel.CENTER));
+        frame.add(new JLabel("Enter Second Number:", JLabel.CENTER));
         frame.add(num2Field);
         frame.add(buttonPanel);
         frame.add(resultLabel);
